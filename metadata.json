@@ -1,0 +1,6 @@
+{
+  "name": "8-Directional 3D Billboard Game",
+  "description": "An immersive 8-directional Three.js game featuring a 2D billboard sprite, customizable controls, punch attacks, and dynamic skill effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Animated float for logo and items */
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+
+  /* Shine effect for buttons */
+  @keyframes shine {
+    100% {
+      transform: translateX(100%) skewX(-30deg);
+    }
+  }
+
+  /* Floating animation */
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+
+  /* Shine effect class */
+  .animate-shine {
+    animation: shine 1.6s ease-out infinite;
+  }
+
+  /* Fade in class */
+  .animate-fade-in {
+    animation: fadeIn 0.35s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  /* Rising text animation */
+  @keyframes rise {
+    0% {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-25px) scale(0.9);
+      opacity: 0;
+    }
+  }
+
+  .animate-rise {
+    animation: rise 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  }
+}
+
+/* Custom retro styling scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b;
+}
